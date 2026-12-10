@@ -4,29 +4,7 @@
   document.documentElement.classList.add("js-enabled");
 
   /**
-   * 1. Live Denpasar WITA (Asia/Makassar, UTC+8) Clock
-   */
-  function updateDenpasarTime() {
-    const timeEl = document.getElementById("denpasar-time");
-    if (!timeEl) return;
-
-    try {
-      const now = new Date();
-      const formatter = new Intl.DateTimeFormat("en-GB", {
-        timeZone: "Asia/Makassar",
-        hour: "2-digit",
-        minute: "2-digit",
-        second: "2-digit",
-        hour12: false,
-      });
-      timeEl.textContent = "Denpasar - " + formatter.format(now) + " WITA";
-    } catch (_err) {
-      // Keep default text if Intl timezone is unavailable
-    }
-  }
-
-  /**
-   * 2. Mobile Navigation Drawer Toggle
+   * 1. Mobile Navigation Drawer Toggle
    */
   function initMobileNav() {
     const toggleBtn = document.getElementById("nav-toggle");
@@ -45,7 +23,7 @@
       toggleBtn.setAttribute("aria-expanded", String(isOpen));
     });
 
-    nav.querySelectorAll(".nav-link").forEach(function (link) {
+    nav.querySelectorAll("a").forEach(function (link) {
       link.addEventListener("click", closeMenu);
     });
 
@@ -64,10 +42,10 @@
   }
 
   /**
-   * 3. Active Navigation Highlight on Scroll
+   * 2. Active Navigation Highlight on Scroll
    */
   function initScrollSpy() {
-    const navLinks = Array.from(document.querySelectorAll(".primary-nav .nav-link"));
+    const navLinks = Array.from(document.querySelectorAll("#primary-nav a"));
     if (!navLinks.length || !("IntersectionObserver" in window)) return;
 
     const sectionMap = new Map();
@@ -92,7 +70,7 @@
         });
       },
       {
-        rootMargin: "-35% 0px -55% 0px",
+        rootMargin: "-30% 0px -60% 0px",
         threshold: 0,
       }
     );
@@ -103,7 +81,7 @@
   }
 
   /**
-   * 4. Smooth Scroll Reveal for Sections and Cards
+   * 3. Subtle One-Time Fade Reveal on Scroll
    */
   function initScrollReveal() {
     const revealEls = document.querySelectorAll(".reveal");
@@ -125,8 +103,8 @@
         });
       },
       {
-        rootMargin: "0px 0px -8% 0px",
-        threshold: 0.08,
+        rootMargin: "0px 0px -6% 0px",
+        threshold: 0.05,
       }
     );
 
@@ -136,8 +114,6 @@
   }
 
   document.addEventListener("DOMContentLoaded", function () {
-    updateDenpasarTime();
-    setInterval(updateDenpasarTime, 1000);
     initMobileNav();
     initScrollSpy();
     initScrollReveal();

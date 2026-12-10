@@ -4,19 +4,22 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Vinno Stevano — Internship Showcase at Red System</title>
-  <meta name="description" content="Internship showcase of Vinno Stevano — UI/UX Designer & Laravel Back-end Developer at Red System.">
+  <meta name="description" content="Internship showcase of Vinno Stevano — UI/UX Designer & Laravel Developer Intern at Red System.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Section 1: Home / Header + Hero -->
+  <!-- Section 1: Home / Arc Navigation + Hero -->
   <header id="home" class="home-section">
-    <div class="container home-inner">
-      <div class="topbar">
-        <p class="location-time" id="denpasar-time" aria-live="off">Denpasar - 12:42:00 WITA</p>
+    <div class="arc-nav-shell">
+      <div class="arc-nav-ring" aria-hidden="true">
+        <img src="assets/icons/nav-arc.svg" alt="" width="500" height="500">
+      </div>
 
+      <div class="mobile-topbar">
+        <a href="#home" class="mobile-brand">Vinno Stevano</a>
         <button
           type="button"
           class="nav-toggle"
@@ -29,30 +32,56 @@
           <span class="nav-toggle-bar"></span>
           <span class="nav-toggle-bar"></span>
         </button>
-
-        <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
-          <a href="#home" class="nav-link">Home</a>
-          <a href="#intern" class="nav-link">Intern</a>
-          <a href="#company" class="nav-link">Company</a>
-          <a href="#works" class="nav-link">Works</a>
-          <a href="#tools" class="nav-link">Tools</a>
-        </nav>
       </div>
 
-      <div class="hero-row reveal">
-        <h1 class="hero-title-group" aria-label="Vinno Stevano">
-          <span class="hero-name hero-name--first">Vinno</span>
-          <span class="hero-photo-frame">
-            <img
-              src="assets/images/hero-vinno.png"
-              alt="Vinno Stevano overlooking Kelingking Beach, Nusa Penida"
-              class="hero-photo"
-              width="1200"
-              height="1600"
-            >
-          </span>
-          <span class="hero-name hero-name--last">Stevano</span>
-        </h1>
+      <nav class="arc-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="#home" class="arc-nav-link arc-nav-link--home is-active">Home</a>
+        <a href="#intern" class="arc-nav-link arc-nav-link--intern">Intern</a>
+        <a href="#company" class="arc-nav-link arc-nav-link--company">Company</a>
+        <a href="#works" class="arc-nav-link arc-nav-link--works">Works</a>
+        <a href="#tools" class="arc-nav-link arc-nav-link--tools">Tools</a>
+      </nav>
+    </div>
+
+    <div class="container hero-inner">
+      <div class="hero-previews reveal">
+        <a href="#works" class="hero-preview-card" aria-label="View Autaste project">
+          <img
+            src="assets/images/work-autaste.png"
+            alt="Autaste restaurant web platform preview"
+            class="hero-preview-img"
+            width="4096"
+            height="2731"
+          >
+        </a>
+        <a href="#works" class="hero-preview-card" aria-label="View HanYu Studio project">
+          <img
+            src="assets/images/work-hanyu-studio.png"
+            alt="HanYu Studio dashboard preview"
+            class="hero-preview-img"
+            width="4000"
+            height="3000"
+          >
+        </a>
+      </div>
+
+      <div class="hero-stage reveal">
+        <h1 class="hero-display-name">Vinno Stevano</h1>
+
+        <div class="hero-portrait-frame">
+          <img
+            src="assets/images/hero-vinno.png"
+            alt="Vinno Stevano overlooking Kelingking Beach, Nusa Penida"
+            class="hero-portrait"
+            width="1200"
+            height="1600"
+          >
+        </div>
+
+        <div class="hero-meta">
+          <p class="hero-role">UI/UX Designer &amp; Laravel Developer Intern</p>
+          <p class="hero-quote">&ldquo;Aim as high as you can, yet never forget where you began.&rdquo;</p>
+        </div>
       </div>
     </div>
   </header>
@@ -61,7 +90,7 @@
     <!-- Section 2: Intern -->
     <section id="intern" class="intern-section" aria-labelledby="intern-heading">
       <div class="container intern-inner reveal">
-        <p class="section-eyebrow">01 / INTERN</p>
+        <p class="section-eyebrow">02 / INTERN</p>
 
         <div class="intern-grid">
           <div class="intern-title-col">
@@ -81,120 +110,169 @@
       </div>
     </section>
 
-    <!-- Section 3: Company -->
-    <section id="company" class="company-section" aria-label="Red System Company">
-      <div class="container company-inner">
-        <div class="company-word company-word--top reveal">
-          <h2 class="display-heading display-heading--red">RED</h2>
-        </div>
+    <!-- Section 3: Company Banner (Red System) -->
+    <section id="company" class="company-section" aria-label="Red System Company Overview">
+      <div class="company-banner-wrap reveal">
+        <div class="company-banner">
+          <img
+            src="assets/images/company-red-system.png"
+            alt="Red System developer workspace"
+            class="company-banner-bg"
+            width="1024"
+            height="683"
+            loading="lazy"
+          >
 
-        <div class="company-gallery reveal">
-          <figure class="company-photo-card company-photo-card--side">
-            <img
-              src="assets/images/company-1.png"
-              alt="Red System presenter showcasing web development code on display"
-              class="company-photo company-photo--left"
-              width="1536"
-              height="1024"
-              loading="lazy"
-            >
-          </figure>
-          <figure class="company-photo-card company-photo-card--center">
-            <img
-              src="assets/images/company-2.png"
-              alt="Red System engineering team collaborating at the office"
-              class="company-photo"
-              width="1448"
-              height="1086"
-              loading="lazy"
-            >
-          </figure>
-          <figure class="company-photo-card company-photo-card--side">
-            <img
-              src="assets/images/company-3.png"
-              alt="Developer building mobile and web interface on laptop"
-              class="company-photo"
-              width="1500"
-              height="1000"
-              loading="lazy"
-            >
-          </figure>
-        </div>
+          <div class="company-banner-content">
+            <div class="company-top-row">
+              <h2 class="company-brand-title" aria-label="Red System">
+                <span class="company-brand-red">Red</span>
+                <span class="company-brand-system">System</span>
+              </h2>
 
-        <div class="company-word company-word--bottom reveal">
-          <p class="display-heading display-heading--black" aria-hidden="true">System</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section 4: Vision & Mission -->
-    <section id="vision-mission" class="vision-mission-section" aria-labelledby="vision-heading">
-      <div class="container vision-mission-inner">
-        <div class="vision-header reveal">
-          <h2 id="vision-heading" class="display-heading display-heading--bright-red">VISION</h2>
-          <p class="vision-statement">
-            Making technology accessible and practical to empower MSMEs for smarter, sustainable growth and positive social impact.
-          </p>
-          <p class="section-eyebrow section-eyebrow--light">02 / Company - Vision</p>
-        </div>
-
-        <div class="mission-grid">
-          <article class="mission-card mission-card--theme-red-body mission-card--pos-1 reveal">
-            <h3 class="mission-card-title">Democratizing Technology</h3>
-            <div class="mission-card-footer">
-              <p class="mission-card-desc">
-                Making affordable technology accessible for everyone to foster meaningful growth together.
-              </p>
-              <span class="mission-card-num">01</span>
+              <ul class="company-services" aria-label="Red System Services">
+                <li>ERP Development</li>
+                <li>Back-End Development</li>
+                <li>Front-End Development</li>
+                <li>Web Development</li>
+                <li>Mobile Development</li>
+              </ul>
             </div>
-          </article>
 
-          <article class="mission-card mission-card--theme-red-body mission-card--pos-3 reveal">
-            <h3 class="mission-card-title">Product Innovation</h3>
-            <div class="mission-card-footer">
-              <p class="mission-card-desc">
-                Ready-to-use SaaS tools: Forstaff, Akunta, REDPOS, NeoMR, and Pulsain.
-              </p>
-              <span class="mission-card-num">03</span>
+            <div class="company-markers" aria-hidden="true">
+              <img src="assets/icons/plus-white.svg" alt="" class="company-marker" width="25" height="25">
+              <img src="assets/icons/plus-white-rotated.svg" alt="" class="company-marker company-marker--cross" width="25" height="25">
+              <img src="assets/icons/plus-white.svg" alt="" class="company-marker" width="25" height="25">
+              <img src="assets/icons/plus-white-rotated.svg" alt="" class="company-marker company-marker--cross" width="25" height="25">
+              <img src="assets/icons/plus-white.svg" alt="" class="company-marker" width="25" height="25">
+              <img src="assets/icons/plus-white-rotated.svg" alt="" class="company-marker company-marker--cross" width="25" height="25">
+              <img src="assets/icons/plus-white.svg" alt="" class="company-marker" width="25" height="25">
             </div>
-          </article>
 
-          <div class="mission-heading-block reveal">
-            <p class="section-eyebrow section-eyebrow--light">02 / Company - Mission</p>
-            <h2 class="mission-heading">MISSION</h2>
+            <div class="company-bottom-row">
+              <p class="company-mission-quote">
+                Our mission is simple: to make technology work for everyone and create meaningful growth together.
+              </p>
+
+              <aside class="ceo-card" aria-label="Chief Executive Officer">
+                <div class="ceo-photo-panel">
+                  <div class="ceo-photo-frame">
+                    <img
+                      src="assets/images/ceo-kadek-bondan.png"
+                      alt="Kadek Bondan Noviada, CEO of Red System"
+                      class="ceo-photo"
+                      width="1500"
+                      height="1750"
+                      loading="lazy"
+                    >
+                  </div>
+                </div>
+
+                <div class="ceo-info-panel">
+                  <div class="ceo-meta">
+                    <div class="ceo-role-group">
+                      <p class="ceo-role-short">CEO</p>
+                      <p class="ceo-role-full">Chief Executive Officer</p>
+                    </div>
+                    <p class="ceo-name">Kadek Bondan Noviada</p>
+                  </div>
+
+                  <div class="ceo-badge">
+                    <img src="assets/icons/dot-white.svg" alt="" class="ceo-badge-dot" width="8" height="8">
+                    <span>Red System</span>
+                  </div>
+                </div>
+              </aside>
+            </div>
           </div>
+        </div>
+      </div>
+    </section>
 
-          <article class="mission-card mission-card--theme-red-title mission-card--pos-2 reveal">
-            <h3 class="mission-card-title">Digital Transformation</h3>
-            <div class="mission-card-footer">
-              <p class="mission-card-desc">
-                Custom web/mobile apps, system integration, and ERP solutions to scale businesses.
+    <!-- Section 4: Vision -->
+    <section id="vision" class="vision-section" aria-labelledby="vision-heading">
+      <div class="container vision-inner reveal">
+        <div class="vision-left">
+          <p class="section-eyebrow">03 / Company</p>
+          <h2 id="vision-heading" class="display-heading display-heading--red">VISION</h2>
+        </div>
+
+        <div class="vision-right">
+          <p class="vision-lead">
+            <span class="vision-lead-muted">Our approach is simple: </span>Making technology accessible and practical to empower MSMEs for smarter, sustainable growth and positive social impact.
+          </p>
+          <p class="vision-tagline">
+            Purposeful websites. Practical strategies. Measurable growth.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Mission -->
+    <section id="mission" class="mission-section" aria-labelledby="mission-heading">
+      <div class="container mission-header reveal">
+        <h2 id="mission-heading" class="display-heading display-heading--red mission-heading">MISSION</h2>
+      </div>
+
+      <div class="mission-grid-band">
+        <div class="mission-grid">
+          <article class="mission-cell reveal">
+            <p class="mission-num">01</p>
+            <div class="mission-copy">
+              <h3 class="mission-title">Democratizing Technology</h3>
+              <p class="mission-desc">
+                Making accessible, cost-effective technology that drives meaningful shared growth.
               </p>
-              <span class="mission-card-num">02</span>
             </div>
           </article>
 
-          <article class="mission-card mission-card--theme-red-title mission-card--pos-4 reveal">
-            <h3 class="mission-card-title">Social Impact</h3>
-            <div class="mission-card-footer">
-              <p class="mission-card-desc">
-                Giving back to the community through purposeful CSR and charity initiatives.
+          <article class="mission-cell reveal">
+            <p class="mission-num">02</p>
+            <div class="mission-copy">
+              <h3 class="mission-title">Digital Transformation</h3>
+              <p class="mission-desc">
+                Custom web, mobile, and ERP solutions for hospitality, healthcare, wellness, and growing businesses.
               </p>
-              <span class="mission-card-num">04</span>
+            </div>
+          </article>
+
+          <article class="mission-cell reveal">
+            <p class="mission-num">03</p>
+            <div class="mission-copy">
+              <h3 class="mission-title">SaaS Products</h3>
+              <p class="mission-desc">
+                Ready-to-use business apps—Forstaff, Akunta, REDPOS, NeoMR, and Pulsain—to streamline daily operations.
+              </p>
+            </div>
+          </article>
+
+          <article class="mission-cell reveal">
+            <p class="mission-num">04</p>
+            <div class="mission-copy">
+              <h3 class="mission-title">Social Impact</h3>
+              <p class="mission-desc">
+                Creating real-world value beyond business through CSR programs and charitable initiatives.
+              </p>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Section 5: Works -->
+    <!-- Section 6: Works -->
     <section id="works" class="works-section" aria-labelledby="works-heading">
       <div class="container works-inner">
-        <h2 id="works-heading" class="display-heading display-heading--red works-heading reveal">WORKS</h2>
+        <div class="works-header reveal">
+          <p class="section-eyebrow">04 / Works</p>
+          <h2 id="works-heading" class="display-heading display-heading--red works-heading">WORKS</h2>
+          <p class="works-intro">
+            From initial wireframes to functional code, here are the real-world projects I designed and built during my internship.
+          </p>
+        </div>
 
         <div class="works-grid">
-          <article class="work-card reveal">
-            <div class="work-thumb">
+          <article class="work-card work-card--compact reveal">
+            <div class="work-thumb work-thumb--compact">
               <img
                 src="assets/images/work-autaste.png"
                 alt="Autaste restaurant web platform displayed on laptop mockup"
@@ -207,11 +285,11 @@
             <h3 class="work-title">Autaste - 2026</h3>
           </article>
 
-          <article class="work-card reveal">
-            <div class="work-thumb">
+          <article class="work-card work-card--tall reveal">
+            <div class="work-thumb work-thumb--tall">
               <img
                 src="assets/images/work-hanyu-studio.png"
-                alt="HanYu Studio dashboard web application displayed on laptop mockup"
+                alt="HanYu Studio web application displayed on laptop mockup"
                 class="work-image"
                 width="4000"
                 height="3000"
@@ -224,82 +302,102 @@
       </div>
     </section>
 
-    <!-- Section 6: Tools -->
+    <!-- Section 7: Tools -->
     <section id="tools" class="tools-section" aria-labelledby="tools-heading">
       <div class="container tools-inner">
-        <div class="tools-grid">
-          <div class="tools-header reveal">
-            <h2 id="tools-heading" class="display-heading display-heading--red">TOOLS</h2>
-            <p class="tools-desc">
-              The core technologies and software powering my design and back-end development workflow.
-            </p>
+        <div class="tools-header reveal">
+          <h2 id="tools-heading" class="display-heading display-heading--red">TOOLS</h2>
+          <p class="tools-desc">
+            The core technologies and software powering my design and back-end development workflow.
+          </p>
+        </div>
+
+        <div class="tools-rows">
+          <div class="tools-row tools-row--first reveal">
+            <div class="tool-tile" title="HTML5">
+              <img src="assets/icons/html5.svg" alt="HTML5" class="tool-icon" width="128" height="128" loading="lazy">
+            </div>
+            <div class="tool-tile" title="CSS3">
+              <img src="assets/icons/css3.svg" alt="CSS3" class="tool-icon" width="128" height="128" loading="lazy">
+            </div>
+            <div class="tool-tile" title="JavaScript">
+              <img src="assets/icons/javascript.svg" alt="JavaScript" class="tool-icon" width="128" height="128" loading="lazy">
+            </div>
+            <div class="tool-tile" title="PHP">
+              <img src="assets/icons/php.svg" alt="PHP" class="tool-icon" width="128" height="128" loading="lazy">
+            </div>
           </div>
 
-          <div class="tool-tile tool-tile--html reveal" title="HTML5">
-            <img src="assets/icons/html5.svg" alt="HTML5" class="tool-icon" width="128" height="128" loading="lazy">
-          </div>
-
-          <div class="tool-tile tool-tile--css reveal" title="CSS3">
-            <img src="assets/icons/css3.svg" alt="CSS3" class="tool-icon" width="128" height="128" loading="lazy">
-          </div>
-
-          <div class="tool-tile tool-tile--js reveal" title="JavaScript">
-            <img src="assets/icons/javascript.svg" alt="JavaScript" class="tool-icon" width="128" height="128" loading="lazy">
-          </div>
-
-          <div class="tool-tile tool-tile--php reveal" title="PHP">
-            <img src="assets/icons/php.svg" alt="PHP" class="tool-icon" width="128" height="128" loading="lazy">
-          </div>
-
-          <div class="tool-tile tool-tile--laravel reveal" title="Laravel">
-            <img src="assets/icons/laravel.svg" alt="Laravel" class="tool-icon" width="128" height="128" loading="lazy">
-          </div>
-
-          <div class="tool-tile tool-tile--filament reveal" title="Filament">
-            <img src="assets/icons/filament.svg" alt="Filament" class="tool-icon" width="128" height="128" loading="lazy">
-          </div>
-
-          <div class="tool-tile tool-tile--vscode reveal" title="Visual Studio Code">
-            <img src="assets/icons/vscode.svg" alt="Visual Studio Code" class="tool-icon" width="128" height="128" loading="lazy">
-          </div>
-
-          <div class="tool-tile tool-tile--laragon reveal" title="Laragon">
-            <img src="assets/icons/laragon.png" alt="Laragon" class="tool-icon" width="128" height="128" loading="lazy">
-          </div>
-
-          <div class="tool-tile tool-tile--antigravity reveal" title="Antigravity">
-            <img src="assets/icons/antigravity.png" alt="Antigravity" class="tool-icon" width="128" height="128" loading="lazy">
+          <div class="tools-row tools-row--second reveal">
+            <div class="tool-tile" title="Laravel">
+              <img src="assets/icons/laravel.svg" alt="Laravel" class="tool-icon" width="128" height="128" loading="lazy">
+            </div>
+            <div class="tool-tile" title="Filament">
+              <img src="assets/icons/filament.svg" alt="Filament" class="tool-icon" width="128" height="128" loading="lazy">
+            </div>
+            <div class="tool-tile" title="Visual Studio Code">
+              <img src="assets/icons/vscode.svg" alt="Visual Studio Code" class="tool-icon" width="128" height="128" loading="lazy">
+            </div>
+            <div class="tool-tile" title="Laragon">
+              <img src="assets/icons/laragon.png" alt="Laragon" class="tool-icon" width="128" height="128" loading="lazy">
+            </div>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Section 7: Footer -->
+  <!-- Section 8: Footer -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-columns">
-        <div class="footer-col footer-col--menu">
-          <h3 class="footer-col-title">Menu</h3>
-          <ul class="footer-links">
-            <li><a href="#home" class="footer-link">Home</a></li>
-            <li><a href="#intern" class="footer-link">Intern</a></li>
-            <li><a href="#company" class="footer-link">Company</a></li>
-            <li><a href="#works" class="footer-link">Works</a></li>
-            <li><a href="#tools" class="footer-link">Tools</a></li>
-          </ul>
+      <div class="footer-top">
+        <div class="footer-intro">
+          <img src="assets/icons/footer-plus-lg.svg" alt="" class="footer-plus-lg" width="40" height="40" aria-hidden="true">
+          <div class="footer-intro-copy">
+            <p class="footer-role">UI / UX Designer - Laravel Intern</p>
+            <p class="footer-thanks">Thank you for your attention.</p>
+          </div>
         </div>
 
-        <div class="footer-col footer-col--socials">
-          <h3 class="footer-col-title">Socials</h3>
-          <ul class="footer-links">
-            <li><a href="#" class="footer-link">Instagram</a></li>
-            <li><a href="#" class="footer-link">Github</a></li>
-          </ul>
+        <div class="footer-nav-groups">
+          <div class="footer-col">
+            <img src="assets/icons/footer-plus-sm.svg" alt="" class="footer-plus-sm" width="32" height="32" aria-hidden="true">
+            <div class="footer-col-body">
+              <h3 class="footer-col-title">Navigation</h3>
+              <ul class="footer-links">
+                <li><a href="#home" class="footer-link">Home</a></li>
+                <li><a href="#intern" class="footer-link">Intern</a></li>
+                <li><a href="#company" class="footer-link">Company</a></li>
+                <li><a href="#works" class="footer-link">Works</a></li>
+                <li><a href="#tools" class="footer-link">Tools</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <img src="assets/icons/footer-plus-sm.svg" alt="" class="footer-plus-sm" width="32" height="32" aria-hidden="true">
+            <div class="footer-col-body">
+              <h3 class="footer-col-title">Social</h3>
+              <ul class="footer-links">
+                <li>
+                  <a href="#" class="footer-link footer-link--external">
+                    <span>Instagram</span>
+                    <img src="assets/icons/arrow-up-right.svg" alt="" class="footer-arrow" width="8" height="8" aria-hidden="true">
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="footer-link footer-link--external">
+                    <span>Github</span>
+                    <img src="assets/icons/arrow-up-right.svg" alt="" class="footer-arrow" width="8" height="8" aria-hidden="true">
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
 
-      <p class="footer-wordmark" aria-label="VIN">VIN</p>
+      <p class="footer-wordmark" aria-label="VINNO STEVANO">VINNO STEVANO</p>
     </div>
   </footer>
 
