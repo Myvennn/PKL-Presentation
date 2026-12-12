@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Autaste. — Implementasi Filament 5.7.6 Untuk Panel Admin</title>
+  <meta name="description" content="Studi kasus Autaste: Integrasi panel admin Filament 5.7.6 dengan Laravel dan SQLite untuk pengelolaan menu restoran.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&family=Roboto+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="detail-header">
+    <div class="arc-nav-shell">
+      <div class="arc-nav-ring" aria-hidden="true">
+        <img src="assets/icons/nav-arc.svg" alt="" width="500" height="500">
+      </div>
+
+      <div class="mobile-topbar">
+        <a href="index.html" class="mobile-brand">Vinno Stevano</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+      </div>
+
+      <nav class="arc-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="index.html#home" class="arc-nav-link arc-nav-link--home">Home</a>
+        <a href="index.html#intern" class="arc-nav-link arc-nav-link--intern">Intern</a>
+        <a href="index.html#company" class="arc-nav-link arc-nav-link--company">Company</a>
+        <a href="index.html#works" class="arc-nav-link arc-nav-link--works is-active">Works</a>
+        <a href="index.html#tools" class="arc-nav-link arc-nav-link--tools">Tools</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Project Hero -->
+    <section class="detail-hero-section" aria-labelledby="project-heading">
+      <div class="container detail-hero-inner reveal">
+        <div class="detail-title-group">
+          <h1 id="project-heading" class="display-heading display-heading--red">Autaste.</h1>
+          <p class="detail-subtitle">Implementasi Filament 5.7.6 Untuk Panel Admin</p>
+        </div>
+
+        <div class="detail-showcase-frame detail-showcase-frame--wide">
+          <img
+            src="assets/images/work-autaste-filament.png"
+            alt="Tampilan panel admin Filament 5.7.6 untuk manajemen daftar menu Autaste"
+            class="detail-showcase-img"
+            width="1897"
+            height="906"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Breakdown & Link -->
+    <section class="detail-story-section" aria-label="Detail Pengerjaan">
+      <div class="container detail-story-inner">
+        <div class="detail-steps">
+          <article class="detail-step-row reveal">
+            <p class="detail-step-num">01</p>
+            <h2 class="detail-step-heading">Latar Belakang Pengerjaan</h2>
+            <p class="detail-step-text">
+              Integrasi panel admin Filament (v5.7.6) dilakukan agar pengelola restoran Autaste dapat menambah, menyunting, dan menghapus daftar hidangan maupun fotonya secara mandiri tanpa perlu menyentuh kode program.
+            </p>
+          </article>
+
+          <article class="detail-step-row reveal">
+            <p class="detail-step-num">02</p>
+            <h2 class="detail-step-heading">Proses Pengerjaan</h2>
+            <p class="detail-step-text">
+              Pengerjaan meliputi instalasi paket Filament melalui Composer, pembuatan akun administrator, pembatasan hak akses rute <code>/admin</code> hanya untuk pengguna berstatus <code>is_admin = true</code>, serta pembuatan <code>MenuResource</code> lengkap dengan formulir modal unggah foto dan tabel daftar menu.
+            </p>
+          </article>
+
+          <article class="detail-step-row reveal">
+            <p class="detail-step-num">03</p>
+            <h2 class="detail-step-heading">Hasil Akhir</h2>
+            <p class="detail-step-text">
+              Hasil akhir tahap ini adalah panel admin Filament yang terintegrasi penuh dengan basis data SQLite, memungkinkan pengelolaan data hidangan (nama, deskripsi, harga Rupiah, dan foto) yang otomatis langsung tampil di halaman pengunjung.
+            </p>
+          </article>
+        </div>
+
+        <div class="detail-link-row reveal">
+          <p class="detail-link-label">LINK</p>
+          <a
+            href="https://autaste.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="detail-link-url"
+          >https://autaste.vercel.app/</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Related Works -->
+    <section id="works" class="works-section works-section--detail" aria-labelledby="works-heading">
+      <div class="container works-inner">
+        <div class="works-header reveal">
+          <h2 id="works-heading" class="display-heading display-heading--red works-heading">WORKS</h2>
+          <p class="works-intro">
+            From initial wireframes to functional code, here are the real-world projects I designed and built during my internship.
+          </p>
+        </div>
+
+        <div class="works-grid works-grid--three">
+          <div class="works-col-left">
+            <a href="desktop-3.html" class="work-card reveal">
+              <div class="work-thumb work-thumb--wide">
+                <img
+                  src="assets/images/work-autaste-html.png"
+                  alt="Autaste landing page HTML, CSS, dan JavaScript"
+                  class="work-image"
+                  width="1892"
+                  height="916"
+                  loading="lazy"
+                >
+              </div>
+              <h3 class="work-title">Penulisan Kode HTML, CSS, &amp; JS Web Restoran</h3>
+            </a>
+
+            <a href="desktop-5.html" class="work-card is-current reveal" aria-current="page">
+              <div class="work-thumb work-thumb--wide">
+                <img
+                  src="assets/images/work-autaste-filament.png"
+                  alt="Panel admin Filament 5.7.6 untuk manajemen menu Autaste"
+                  class="work-image"
+                  width="1897"
+                  height="906"
+                  loading="lazy"
+                >
+              </div>
+              <h3 class="work-title">Implementasi Filament 5.7.6 Untuk Panel Admin</h3>
+            </a>
+          </div>
+
+          <a href="desktop-4.html" class="work-card work-card--tall reveal">
+            <div class="work-thumb work-thumb--tall-laravel">
+              <img
+                src="assets/images/work-autaste-laravel.png"
+                alt="Halaman menu dinamis Autaste dengan Laravel 13.25 dan PHP 8.5"
+                class="work-image"
+                width="967"
+                height="836"
+                loading="lazy"
+              >
+            </div>
+            <h3 class="work-title">Implementasi Laravel 13.25 &amp; PHP 8.5</h3>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-intro">
+          <img src="assets/icons/footer-plus-lg.svg" alt="" class="footer-plus-lg" width="40" height="40" aria-hidden="true">
+          <div class="footer-intro-copy">
+            <p class="footer-role">UI / UX Designer - Laravel Intern</p>
+            <p class="footer-thanks">Thank you for your attention.</p>
+          </div>
+        </div>
+
+        <div class="footer-nav-groups">
+          <div class="footer-col">
+            <img src="assets/icons/footer-plus-sm.svg" alt="" class="footer-plus-sm" width="32" height="32" aria-hidden="true">
+            <div class="footer-col-body">
+              <h3 class="footer-col-title">Navigation</h3>
+              <ul class="footer-links">
+                <li><a href="index.html#home" class="footer-link">Home</a></li>
+                <li><a href="index.html#intern" class="footer-link">Intern</a></li>
+                <li><a href="index.html#company" class="footer-link">Company</a></li>
+                <li><a href="index.html#works" class="footer-link">Works</a></li>
+                <li><a href="index.html#tools" class="footer-link">Tools</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <img src="assets/icons/footer-plus-sm.svg" alt="" class="footer-plus-sm" width="32" height="32" aria-hidden="true">
+            <div class="footer-col-body">
+              <h3 class="footer-col-title">Social</h3>
+              <ul class="footer-links">
+                <li>
+                  <a href="#" class="footer-link footer-link--external">
+                    <span>Instagram</span>
+                    <img src="assets/icons/arrow-up-right.svg" alt="" class="footer-arrow" width="8" height="8" aria-hidden="true">
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="footer-link footer-link--external">
+                    <span>Github</span>
+                    <img src="assets/icons/arrow-up-right.svg" alt="" class="footer-arrow" width="8" height="8" aria-hidden="true">
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="footer-wordmark" aria-label="VINNO STEVANO">VINNO STEVANO</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
