@@ -156,6 +156,7 @@ ul {
   transform: translateX(-50%);
   pointer-events: none;
   opacity: 0.22;
+  transition: opacity var(--duration-fast) var(--ease-subtle);
 }
 
 .arc-nav-ring img {
@@ -216,6 +217,56 @@ ul {
 .arc-nav-link--company { left: 50%; top: 145px; }
 .arc-nav-link--works   { left: calc(50% + 135px); top: 109px; }
 .arc-nav-link--tools   { left: calc(50% + 215px); top: 38px; }
+
+/* Floating Sticky Pill Navbar when scrolled (desktop & tablet) */
+@media (min-width: 641px) {
+  .arc-nav-shell.is-scrolled .arc-nav-ring {
+    opacity: 0;
+  }
+
+  .arc-nav-shell.is-scrolled .arc-nav {
+    position: fixed;
+    top: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
+    width: auto;
+    height: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 6px;
+    border-radius: 9999px;
+    background-color: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  }
+
+  .arc-nav-shell.is-scrolled .arc-nav-link {
+    position: static;
+    transform: none;
+    padding: 8px 16px;
+    background-color: transparent;
+    border-color: transparent;
+    box-shadow: none;
+  }
+
+  .arc-nav-shell.is-scrolled .arc-nav-link:hover,
+  .arc-nav-shell.is-scrolled .arc-nav-link:focus-visible {
+    color: var(--color-accent);
+    background-color: rgba(185, 28, 28, 0.06);
+    border-color: transparent;
+    box-shadow: none;
+  }
+
+  .arc-nav-shell.is-scrolled .arc-nav-link.is-active {
+    background-color: var(--color-text);
+    color: var(--color-text-inverse);
+    border-color: var(--color-text);
+  }
+}
 
 /* Mobile Toggle Button (hidden on desktop) */
 .nav-toggle {
@@ -370,7 +421,7 @@ ul {
    ========================================================================== */
 .intern-section {
   margin-top: var(--section-gap);
-  scroll-margin-top: 40px;
+  scroll-margin-top: 84px;
 }
 
 .intern-inner {
@@ -418,7 +469,7 @@ ul {
    ========================================================================== */
 .company-section {
   margin-top: var(--section-gap);
-  scroll-margin-top: 32px;
+  scroll-margin-top: 84px;
 }
 
 .company-banner-wrap {
@@ -765,7 +816,7 @@ ul {
    ========================================================================== */
 .works-section {
   margin-top: var(--section-gap);
-  scroll-margin-top: 40px;
+  scroll-margin-top: 84px;
 }
 
 .works-inner {
@@ -872,7 +923,7 @@ ul {
    ========================================================================== */
 .tools-section {
   margin-top: var(--section-gap);
-  scroll-margin-top: 40px;
+  scroll-margin-top: 84px;
 }
 
 .tools-inner {
@@ -1533,10 +1584,30 @@ ul {
     font-size: clamp(2.75rem, 13vw, 3.75rem);
   }
 
-  /* Switch arc nav cleanly to compact mobile header + drawer */
+  /* Switch arc nav cleanly to fixed mobile header + drawer */
   .arc-nav-shell {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
     height: auto;
-    padding: 20px var(--gutter-x) 0;
+    padding: 14px var(--gutter-x);
+    background-color: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid transparent;
+    transition: border-color var(--duration-fast) var(--ease-subtle), box-shadow var(--duration-fast) var(--ease-subtle);
+  }
+
+  .arc-nav-shell.is-scrolled {
+    border-bottom-color: rgba(0, 0, 0, 0.08);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+  }
+
+  .home-section,
+  .detail-header {
+    padding-top: 68px;
   }
 
   .arc-nav-ring {

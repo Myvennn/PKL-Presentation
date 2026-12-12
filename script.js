@@ -4,7 +4,24 @@
   document.documentElement.classList.add("js-enabled");
 
   /**
-   * 1. Mobile Navigation Drawer Toggle
+   * 1. Sticky Floating Navbar on Scroll
+   */
+  function initStickyNav() {
+    const navShell = document.querySelector(".arc-nav-shell");
+    if (!navShell) return;
+
+    function updateNavState() {
+      const threshold = window.innerWidth <= 640 ? 12 : 140;
+      navShell.classList.toggle("is-scrolled", window.scrollY > threshold);
+    }
+
+    updateNavState();
+    window.addEventListener("scroll", updateNavState, { passive: true });
+    window.addEventListener("resize", updateNavState, { passive: true });
+  }
+
+  /**
+   * 2. Mobile Navigation Drawer Toggle
    */
   function initMobileNav() {
     const toggleBtn = document.getElementById("nav-toggle");
@@ -114,6 +131,7 @@
   }
 
   document.addEventListener("DOMContentLoaded", function () {
+    initStickyNav();
     initMobileNav();
     initScrollSpy();
     initScrollReveal();
